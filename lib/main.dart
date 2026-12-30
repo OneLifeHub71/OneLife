@@ -1,5 +1,4 @@
-import 'package:flutter/material.dart';
-
+import 'package:material_ui/material_ui.dart';
 void main() => runApp(const OneLifeApp());
 
 class OneLifeApp extends StatefulWidget {
@@ -45,7 +44,7 @@ class _OneLifeAppState extends State<OneLifeApp> {
           brightness: Brightness.light,
         ),
         scaffoldBackgroundColor: const Color(0xFFF7F9F8),
-        cardTheme: CardTheme(
+        cardTheme: CardThemeData(
           elevation: 0,
           color: Colors.white,
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18)),
